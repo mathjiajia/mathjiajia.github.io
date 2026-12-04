@@ -1,0 +1,154 @@
+# site description
+description = "Welcome to Jia Jia's Research Site"
+# site keywords
+keywords = ["Jia Jia", "Math", "Algebraic Geometry", "Birational Geometry"]
+# App icon config
+[app]
+# optional site title override for the app when added to an iOS home screen or Android launcher
+title = "Math Jia Jia"
+# whether to omit favicon resource links
+noFavicon = false
+# modern SVG favicon to use in place of older style .png and .ico files
+svgFavicon = ""
+# Safari mask icon color
+iconColor = "#5bbad5"
+# Windows v8-10 tile color
+tileColor = "#da532c"
+# Search config
+[search]
+enable = true
+# type of search engine ("algolia", "fuse")
+type = "algolia"
+# max index length of the chunked content
+contentLength = 4000
+# placeholder of the search bar
+placeholder = ""
+# max number of results length
+maxResultLength = 10
+# snippet length of the result
+snippetLength = 300
+# HTML tag name of the highlight part in results
+highlightTag = "em"
+# whether to use the absolute URL based on the baseURL in search index
+absoluteURL = false
+[search.algolia]
+index = "gh"
+appID = "QIR9G366NL"
+searchKey = "fa2c4e59e4d9da7afecfe99c54b233fc"
+[search.fuse]
+# https://fusejs.io/api/options.html
+isCaseSensitive = false
+minMatchCharLength = 2
+findAllMatches = false
+location = 0
+threshold = 0.1
+distance = 100
+ignoreLocation = true
+useExtendedSearch = false
+ignoreFieldNorm = false
+# Home page config
+[home]
+# amount of RSS pages
+rss = 10
+# Home page profile
+[home.profile]
+enable = true
+# Gravatar Email for preferred avatar in home page
+gravatarEmail = "mathjiajia@gmail.com"
+# URL of avatar shown in home page
+avatarURL = "/images/avatar.webp"
+# URL the avatar links to
+avatarLinkURL = ""
+# title shown in home page (HTML format is supported)
+title = ""
+# subtitle shown in home page
+subtitle = "Mathematics, Algebraic Geometry"
+# whether to use typeit animation for subtitle
+typeit = true
+# whether to show social links
+social = true
+# disclaimer (HTML format is supported)
+disclaimer = "~~~~~*~~~~~*~~~~~*~~~~~"
+# Home page posts
+[home.posts]
+enable = false
+# special amount of posts in each home posts page
+paginate = 7
+# Social config in home page
+[social]
+Angellist = ""
+Bandcamp = ""
+Behance = ""
+Bilibili = ""
+Bitbucket = ""
+BuyMeACoffee = ""
+Codepen = ""
+Deviantart = ""
+Devto = ""
+Douban = ""
+Dribbble = ""
+Email = "mathjiajia@gmail.com"
+Facebook = ""
+Fivehundredpx = ""
+Flickr = ""
+Foursquare = ""
+FreeCodeCamp = ""
+Gitea = ""
+GitHub = "mathjiajia"
+Gitlab = ""
+Goodreads = ""
+Googlescholar = "user=Z8amnfgAAAAJ&hl=en"
+Hackernews = ""
+Instagram = ""
+Jsfiddle = ""
+Keybase = ""
+Kickstarter = ""
+Ko-Fi = ""
+Lastfm = ""
+Liberapay = ""
+Linkedin = "jia-jia-9b9175162"
+Linktree = ""
+Matrix = ""
+Medium = ""
+Mix = ""
+Odnoklassniki = ""
+ORCID = "0000-0002-2693-7278"
+Patreon = ""
+Paypal = ""
+Pinterest = ""
+QQ = ""
+QQGroup = ""
+Quora = ""
+Reddit = ""
+Researchgate = "Jia-Jia-14"
+RSS = true
+Skype = ""
+Slidershare = ""
+Snapchat = ""
+Soundcloud = ""
+Spotify = ""
+Stackoverflow = ""
+Steam = ""
+Strava = ""
+Telegram = ""
+Thingiverse = ""
+Tumblr = ""
+Twitch = ""
+Twitter = ""
+Vine = ""
+VK = ""
+Weibo = ""
+Whatsapp = ""
+Wordpress = ""
+Xing = ""
+XMPP = ""
+Youtubechannel = ""
+Youtubecustom = ""
+Youtubelegacy = ""
+Zhihu = ""
+# Sponsor config
+[sponsor]
+enable = false
+# bio = "If you find this post helpful, please consider sponsoring."
+# link = "https://github.com/sponsors/HEIGE-PCloud"
+# custom = "<a href=\"https://www.buymeacoffee.com/PCloud\" target=\"_blank\"><img src=\"https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png\" alt=\"Buy Me A Coffee\" style=\"height: 40px !important;width: 145 !important;\" ></a>"

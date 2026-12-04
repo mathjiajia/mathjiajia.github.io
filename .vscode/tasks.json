@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "hugo test",
+      "type": "shell",
+      "command": "hugo serve",
+      "options": {
+        "cwd": "/Users/jia/MySite"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "hugo generate",
+      "type": "shell",
+      "command": "hugo",
+      "options": {
+        "cwd": "/Users/jia/MySite"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "open test",
+      "type": "shell",
+      "isBackground": true,
+      "command": "open http://localhost:1313/",
+      "presentation": { "reveal": "never" }
+    }
+  ]
+}

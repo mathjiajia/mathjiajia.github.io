@@ -1,0 +1,30 @@
+# Markup related configuration in Hugo
+
+# Syntax Highlighting (https://gohugo.io/content-management/syntax-highlighting)
+[highlight]
+codeFences = true
+guessSyntax = true
+lineNos = true
+lineNumbersInTable = true
+# false is a necessary configuration (https://github.com/dillonzq/LoveIt/issues/158)
+noClasses = false
+[goldmark]
+[goldmark.extensions]
+definitionList = true
+footnote = true
+linkify = true
+strikethrough = true
+table = true
+taskList = true
+typographer = true
+[goldmark.renderer]
+unsafe = true
+[goldmark.extensions.passthrough]
+enable = false
+[goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)']]
+
+[tableOfContents]
+startLevel = 2
+endLevel = 6

@@ -1,0 +1,61 @@
+# Menu config
+
+[[main]]
+identifier = "home"
+pre = ''
+post = ""
+name = "Home"
+url = "/"
+title = ""
+weight = -1
+[[main]]
+identifier = "publications"
+pre = ''
+post = ""
+name = "Publications"
+url = "/publications/"
+title = ""
+weight = 1
+[[main]]
+identifier = "Conferences"
+pre = ""
+post = ""
+name = "Conferences"
+url = "/conferences/"
+title = ""
+weight = 2
+[[main]]
+identifier = "teaching"
+pre = ''
+post = ""
+name = "Teaching"
+url = "/teaching/"
+title = ""
+weight = 3
+# [[main]]
+#   identifier = "notes"
+# 	pre = ''
+# 	post = ""
+# 	name = "Notes"
+# 	url = "/notes/"
+# 	title = ""
+# 	weight = 4
+[[main]]
+identifier = "utilities"
+pre = ''
+post = ""
+name = "Utilities"
+url = "/utilities/"
+title = ""
+weight = 4
+[[main]]
+identifier = "posts"
+# you can add extra information before the name (HTML format is supported), such as icons
+pre = ''
+# you can add extra information after the name (HTML format is supported), such as icons
+post = ""
+name = "Posts"
+url = "/posts/"
+# title will be shown when you hover on this menu link.
+title = ""
+weight = 5

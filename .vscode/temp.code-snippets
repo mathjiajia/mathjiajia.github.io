@@ -1,0 +1,50 @@
+{
+	"meta data": {
+		"prefix": "temp",
+		"body": [
+			"---",
+			"title: ${1:title}",
+			"date: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}T${CURRENT_HOUR}:${CURRENT_MINUTE}:${CURRENT_SECOND}+0800",
+			"draft: false",
+			"tags: [\"${2:Critical}\"]",
+			"categories: [\"calculus\"]",
+			"featuredImage: \"../img/${3:image_file_name}.jpeg\"",
+			"linkToMarkdown: false",
+			"---",
+			"${4:abstract}",
+			"<!--more-->",
+			"",
+			"${5:main_text}"
+		],
+		"description": "meta data"
+	},
+	"embed pdf": {
+		"prefix": "addpdf",
+		"body": [
+			"<iframe src=\"/pdf/${CLIPBOARD}.pdf\" height=\"1100px\" width=\"100%\"></iframe>",
+			"",
+			"${0:continue}"
+		],
+		"description": "embed pdf"
+	},
+	"embed image": {
+		"prefix": "addimg",
+		"body": [
+			"<img src=\"/img/${CLIPBOARD}.jpg\" align=\"right\" width=\"100%\" alt=\"${1:caption}\">",
+			"",
+			"${0:continue}"
+		],
+		"description": "embed image"
+	},
+	"embed math": {
+		"prefix": "addmath",
+		"body": [
+			"{{< math >}}",
+			"$$",
+			"${0:formula}",
+			"$$",
+			"{{< /math >}}"
+		],
+		"description": "embed math"
+	}
+}

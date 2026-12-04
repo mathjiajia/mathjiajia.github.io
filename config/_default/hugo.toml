@@ -1,0 +1,10 @@
+baseURL = "https://mathjiajia.github.io/"
+defaultContentLanguage = "en"
+title = "Jia Jia Math"
+
+enableRobotsTXT = true
+enableGitInfo = false
+enableEmoji = true
+
+theme = "DoIt"
+# themesDir = "../.."

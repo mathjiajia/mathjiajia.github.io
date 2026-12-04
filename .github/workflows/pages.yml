@@ -1,0 +1,64 @@
+name: Deploy Hugo to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Install Hugo and Dart Sass
+        env:
+          HUGO_VERSION: "0.170.0"
+          DART_SASS_VERSION: "1.108.2"
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o hugo.tar.gz "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          mkdir hugo-bin
+          tar -xzf hugo.tar.gz -C hugo-bin hugo
+          curl -fsSL --retry 3 -o dart-sass.tar.gz "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+          tar -xzf dart-sass.tar.gz
+          echo "$PWD/hugo-bin" >> "$GITHUB_PATH"
+          echo "$PWD/dart-sass" >> "$GITHUB_PATH"
+
+      - name: Build site
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: hugo --environment production --baseURL "${PAGES_URL%/}/" --destination public
+
+      - name: Upload public directory
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy site
+        id: deployment
+        uses: actions/deploy-pages@v5
