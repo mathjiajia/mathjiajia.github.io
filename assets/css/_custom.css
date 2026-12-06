@@ -1,0 +1,73 @@
+/* Web subsets of LXGW WenKai Regular v1.530 (https://github.com/lxgw/LxgwWenKai). */
+:root {
+  --font-body: "LXGW WenKai", system-ui, -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Microsoft YaHei UI", "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-code: "LXGW WenKai", "Source Code Pro", Menlo, Consolas, Monaco,
+    monospace, var(--font-body);
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/punctuation.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2E80-2FDF, U+2FF0-303F, U+3100-312F, U+31A0-31EF,
+    U+FE10-FE1F, U+FE30-FE6F, U+FF01-FF60, U+FFE0-FFE6;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-4.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+4E00-4FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-5.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+5000-5FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-6.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+6000-6FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-7.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+7000-7FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-8.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+8000-8FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/han-9.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+9000-9FFF;
+}
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/extensions.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+3400-4DBF, U+F900-FAFF, U+16FE0-16FFF, U+20000-2FA1F, U+30000-33FFF;
+}
+
+/* Keep this face last so 贾甲 and 首页 use the small homepage subset. */
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("../fonts/lxgw-wenkai/homepage.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+7532, U+8D3E, U+9875, U+9996;
+}
