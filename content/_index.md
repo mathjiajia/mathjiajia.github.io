@@ -40,7 +40,7 @@ Here is my [Curriculum Vitae][cv]
 
 [bgg]: https://ymsc.tsinghua.edu.cn/kxyj/yjtd/syljhyjtd.htm
 [cb]: https://ymsc.tsinghua.edu.cn/en/info/1031/1892.htm
-[cv]: https://mathjiajia.github.io/pdf/cv.pdf
+[cv]: /pdf/cv.pdf
 [dqz]: https://blog.nus.edu.sg/matzdq/
 [nus]: https://www.nus.edu.sg/
 [simis]: https://www.simis.cn/

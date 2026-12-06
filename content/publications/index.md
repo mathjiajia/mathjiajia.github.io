@@ -29,7 +29,7 @@ comment:
    Jia Jia
    and [Sheng Meng][sm],
    [arXiv:2208.12013](https://arxiv.org/abs/2208.12013)
-   | [PDF](https://mathjiajia.github.io/pdf/2022nefbig.pdf)
+   | [PDF](/pdf/2022nefbig.pdf)
 
 1. Equivariant Kähler model for Fujiki's class,
    Journal of Geometric Analysis, **34**, Article number: 349 (2024),
@@ -77,7 +77,7 @@ comment:
    [Junyi Xie][jyx],
    and [De-Qi Zhang][dqz],
    [arXiv:2104.05339](https://arxiv.org/abs/2104.05339)
-   | [PDF](https://mathjiajia.github.io/pdf/2021endomorphisms.pdf)
+   | [PDF](/pdf/2021endomorphisms.pdf)
 
 1. Amplified endomorphisms of Fano fourfolds,
    manuscripta mathematica (2022),
@@ -110,7 +110,7 @@ comment:
     Jia Jia
     and
     [Santai Qu](https://stqumat.github.io),
-    [PDF](https://mathjiajia.github.io/pdf/2026fanofibration.pdf)
+    [PDF](/pdf/2026fanofibration.pdf)
 
 > Working draft (overleaf history available upon request, which dates back to January 2026). We are continuing to revise the manuscript and will post the final version on arXiv soon.
 
