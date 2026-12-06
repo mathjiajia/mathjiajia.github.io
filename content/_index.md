@@ -1,5 +1,5 @@
 ---
-title: "首页"
+title: "Homepage"
 hero: "images/avatar.webp"
 ---
 

@@ -240,7 +240,7 @@ Xing = false
 Mastodon = true
 # Comment config
 [page.comment]
-enable = true
+enable = false
 # Disqus comment config (https://disqus.com/)
 [page.comment.disqus]
 enable = false
@@ -321,8 +321,8 @@ lightTheme = "github-light"
 darkTheme = "github-dark"
 # Twikoo comment config (https://twikoo.js.org/)
 [page.comment.twikoo]
-enable = true
-envId = "https://twikoo-comments-doit.vercel.app/"
+enable = false
+envId = ""
 region = ""
 path = ""
 cloudbase = true                                   # boolean : true / false.
@@ -397,7 +397,7 @@ commentCount = true
 images = []
 # Publisher info
 [page.seo.publisher]
-name = "xxxx"
+name = "Jia Jia"
 logoUrl = "/images/avatar.webp"
 # Related content config
 [page.related]
@@ -435,9 +435,9 @@ sogou = ""
 # Site SEO config
 [seo]
 # image URL
-image = "/images/Apple-Devices-Preview.png"
+image = "/images/avatar.webp"
 # thumbnail URL
-thumbnailUrl = "/images/screenshot.png"
+thumbnailUrl = "/images/avatar.webp"
 
 # Analytics config
 [analytics]

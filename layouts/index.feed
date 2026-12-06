@@ -1,0 +1,44 @@
+{{- $items := slice -}}
+{{- $dateFormat := "2006-01-02T15:04:05Z07:00" -}}
+{{- range where site.RegularPages "Type" "in" site.Params.mainSections -}}
+    {{- $item := dict
+        "id" .Permalink
+        "url" .Permalink
+        "title" .Title
+        "date_published" (.Date.Format $dateFormat)
+        "date_modified" ((.Lastmod | default .Date).Format $dateFormat)
+        "content_html" .Content
+        "language" .Language.Lang
+    -}}
+    {{- with .Summary -}}
+        {{- $item = merge $item (dict "summary" (plainify .)) -}}
+    {{- end -}}
+    {{- with .Params.author -}}
+        {{- $item = merge $item (dict "author" (dict "name" .)) -}}
+    {{- end -}}
+    {{- $items = $items | append $item -}}
+{{- end -}}
+
+{{- $feed := dict
+    "version" "https://jsonfeed.org/version/1.1"
+    "title" site.Title
+    "description" (site.Params.description | default site.Title)
+    "home_page_url" site.BaseURL
+    "icon" (absURL "/apple-touch-icon.png")
+    "favicon" (absURL "/favicon.ico")
+    "items" $items
+-}}
+{{- with .OutputFormats.Get "JsonFeed" -}}
+    {{- $feed = merge $feed (dict "feed_url" .Permalink) -}}
+{{- end -}}
+{{- with site.Params.author.name -}}
+    {{- $author := dict "name" . -}}
+    {{- with site.Params.author.link -}}
+        {{- $author = merge $author (dict "url" .) -}}
+    {{- end -}}
+    {{- with site.Params.author.avatar -}}
+        {{- $author = merge $author (dict "avatar" (absURL .)) -}}
+    {{- end -}}
+    {{- $feed = merge $feed (dict "author" $author) -}}
+{{- end -}}
+{{- $feed | jsonify -}}
