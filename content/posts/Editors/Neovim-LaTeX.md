@@ -13,7 +13,7 @@ series_weight: 2
 lightgallery: true
 ---
 
-In the [previous post](/vscode-and-latex/), I shared a configuration for LaTeX Workshop in VS Code.
+In the [previous post][vscode-guide], I shared a configuration for LaTeX Workshop in VS Code.
 Here I will explain how to build a LaTeX writing environment in Neovim,
 with particular attention to the snippets I use for mathematics.
 
@@ -26,11 +26,11 @@ The main pieces have different jobs:
 
 | Tool | Job |
 | --- | --- |
-| [VimTeX][vimtex] | Compile the document, open the PDF, and navigate LaTeX source |
-| [LuaSnip][luasnip] | Expand snippets and move through their editable fields |
+| [VimTeX] | Compile the document, open the PDF, and navigate LaTeX source |
+| [LuaSnip] | Expand snippets and move through their editable fields |
 | [nvim-math-snippets][math-snippets] | Supply the snippets and their math/text conditions |
 | [Tree-sitter][treesitter] | Parse the document so snippets can recognize the surrounding syntax |
-| [texlab][texlab] | Supply language-server features, including labels and citation completion |
+| [texlab] | Supply language-server features, including labels and citation completion |
 | [blink.cmp][blink] | Display completion candidates in Neovim |
 
 ## Step 0: Preparations
@@ -39,7 +39,7 @@ The main pieces have different jobs:
 
 I use macOS; the editor configuration also applies to Linux with a different PDF viewer.
 You will need a TeX distribution, `latexmk`, Neovim, and `texlab`.
-On macOS, with [Homebrew][homebrew] installed:
+On macOS, with [Homebrew] installed:
 
 ```sh
 brew install neovim texlab tree-sitter-cli
@@ -462,21 +462,23 @@ difference; the rest of the collection can be adapted as needed.
 - [VimTeX documentation][vimtex-help]
 - [LuaSnip manual][luasnip-doc]
 - [blink.cmp: LuaSnip integration][blink-luasnip]
-- [texlab][texlab]
-- [How I'm able to take notes in mathematics lectures using LaTeX and Vim](https://castel.dev/post/lecture-notes-1/)
+- [texlab]
+- [How I'm able to take notes in mathematics lectures using LaTeX and Vim][castel-notes]
 
+[blink]: https://cmp.saghen.dev/
+[blink-keys]: https://cmp.saghen.dev/configuration/keymap
+[blink-luasnip]: https://cmp.saghen.dev/configuration/snippets#luasnip
+[castel-notes]: https://castel.dev/post/lecture-notes-1/
 [homebrew]: https://brew.sh/
-[mactex-brew]: https://formulae.brew.sh/cask/mactex-no-gui
-[skim-brew]: https://formulae.brew.sh/cask/skim
 [lazy-install]: https://lazy.folke.io/installation
-[vimtex]: https://github.com/lervag/vimtex
-[vimtex-help]: https://github.com/lervag/vimtex/blob/master/doc/vimtex.txt
+[lspconfig]: https://github.com/neovim/nvim-lspconfig
 [luasnip]: https://github.com/L3MON4D3/LuaSnip
 [luasnip-doc]: https://github.com/L3MON4D3/LuaSnip/blob/master/DOC.md
+[mactex-brew]: https://formulae.brew.sh/cask/mactex-no-gui
 [math-snippets]: https://github.com/mathjiajia/nvim-math-snippets
-[treesitter]: https://github.com/nvim-treesitter/nvim-treesitter/tree/main
+[skim-brew]: https://formulae.brew.sh/cask/skim
 [texlab]: https://github.com/latex-lsp/texlab
-[blink]: https://cmp.saghen.dev/
-[blink-luasnip]: https://cmp.saghen.dev/configuration/snippets.html#luasnip
-[blink-keys]: https://cmp.saghen.dev/configuration/keymap.html
-[lspconfig]: https://github.com/neovim/nvim-lspconfig
+[treesitter]: https://github.com/nvim-treesitter/nvim-treesitter/tree/main
+[vimtex]: https://github.com/lervag/vimtex
+[vimtex-help]: https://github.com/lervag/vimtex/blob/master/doc/vimtex.txt
+[vscode-guide]: /vscode-and-latex/

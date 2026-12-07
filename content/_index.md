@@ -28,22 +28,26 @@ Here is my [Curriculum Vitae][cv]
 
 1. Sheaf stable pairs, Quot-schemes, and birational geometry,
    [Caucher Birkar][cb], Jia Jia and
-   [Artan Sheshmani](http://www.bimsa.cn/newsinfo/642140.html),
+   [Artan Sheshmani][as],
    Nagoya Journal of Mathematics (2026),
-   [link](https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/sheaf-stable-pairs-quotschemes-and-birational-geometry/B32EE84D2C6CE99A0457710C1BA0D40E)
+   [link][sheaf-stable-pairs]
 
 1. Automorphisms groups of compact complex surfaces: T-Jordan property, Tits alternative and solvability,
    The Journal of Geometric Analysis, **33**, Article number: 219 (2023),
    Jia Jia,
-   [arXiv:2208.07336](https://arxiv.org/abs/2208.07336)
-   | [link](https://link.springer.com/article/10.1007/s12220-023-01268-z)
+   [arXiv:2208.07336]
+   | [link][surface-automorphisms]
 
+[arXiv:2208.07336]: https://arxiv.org/abs/2208.07336
+[as]: https://www.bimsa.cn/detail/artansheshmani.html
 [bgg]: https://ymsc.tsinghua.edu.cn/kxyj/yjtd/syljhyjtd.htm
 [cb]: https://ymsc.tsinghua.edu.cn/en/info/1031/1892.htm
 [cv]: /pdf/cv.pdf
 [dqz]: https://blog.nus.edu.sg/matzdq/
 [nus]: https://www.nus.edu.sg/
+[sheaf-stable-pairs]: https://doi.org/10.1017/nmj.2026.10111
 [simis]: https://www.simis.cn/
+[surface-automorphisms]: https://doi.org/10.1007/s12220-023-01268-z
 [thu]: https://www.tsinghua.edu.cn/en/
 [ymsc]: https://ymsc.tsinghua.edu.cn/en/
 [zju]: https://www.zju.edu.cn/

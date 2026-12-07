@@ -24,9 +24,9 @@ It seems that the Visual Studio Code is one of the beast choice.
 
 ## Step 1. Download & Install TeX Live
 
-Windows users: download `texlive.iso` [here]().
+Windows users: download [`texlive.iso`][texlive_iso].
 
-Mac users: download `MacTeX.pkg` [here][mactex_pkg].
+Mac users: download [`MacTeX.pkg`][mactex_pkg].
 
 Here are some references for the installation:
 
@@ -38,19 +38,19 @@ you should add TeX Live executables to your system `PATH`.
 
 ## Step 2. Download & Install Visual Studio Code
 
-You can download it [here][vscode].
+You can download [Visual Studio Code][vscode].
 The installation is easy.
 
 ## Step 3. Install & Configure LaTeX Workshop
 
 Follows the screenshot below to install the extension `LaTeX Workshop`.
 
-![install-extension](https://mathjiajia.github.io/img/install-extension.jpg "install-extension")
+![install-extension]
 
 After doing that, you may press `Shift` + `Ctrl` + `P` (Windows)
 or `Shift` + `Cmd` + `P` (macOS) to show all commands.
 Then type `Open User Settings JSON` and open the first item (as shown below).
-![open-json](https://mathjiajia.github.io/img/open-json.png "open-json")
+![open-json]
 
 Now copy and paste the following two snippets into your `json` file (inside the brackets `{}` of your file).
 
@@ -150,14 +150,17 @@ If you want to compile the file,
 press `Ctrl` + `Alt` + `B` (Windows) or `option` + `Cmd` + `B` (macOS).
 Moreover, you may choose another recipes from the sidebar.
 There is a button in the right top corner to preview `PDF` file.
-![tex-recipes](https://mathjiajia.github.io/img/tex-recipes.jpg "tex-recipes")
+![tex-recipes]
 
 ### Reference: [LaTeX-Workshop Wiki][latex_workshop]
 
+[install-extension]: /img/install-extension.jpg "install-extension"
 [latex_workshop]: https://github.com/James-Yu/LaTeX-Workshop/wiki
 [mactex]: https://www.tug.org/mactex/
-[mactex_pkg]: https://mirror.ctan.org/systems/mac/mactex/MacTeX.pkg
 [mactex_install]: https://www.tug.org/mactex/mactex-download.html
+[mactex_pkg]: https://mirror.ctan.org/systems/mac/mactex/MacTeX.pkg
+[open-json]: /img/open-json.png "open-json"
+[tex-recipes]: /img/tex-recipes.jpg "tex-recipes"
 [texlive]: https://www.tug.org/texlive/
 [texlive_iso]: https://mirror.ctan.org/systems/texlive/Images/texlive.iso
 [texlive_win]: https://www.tug.org/texlive/windows.html
