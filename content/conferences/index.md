@@ -12,6 +12,14 @@ comment:
    and [De-Qi Zhang][dqz],
    Tuesday 30th August 2022, F2F (S17-0511, NUS) cum Zoom (Meeting ID: 892 1844 8494 Passcode: 709342)
 
+1. [Algebraic Geometry Workshop 2026][ymsc_ag_2026],
+   jointly organised by [Caucher Birkar][cb] and Jia Jia,
+   24 April 2026, Yau Mathematical Sciences Center, Tsinghua University, Beijing.
+
+1. [Modern Algebraic Geometry Workshop][ymsc_modern_ag_2026],
+   jointly organised by [Caucher Birkar][cb] and Jia Jia,
+   5 June 2026, Yau Mathematical Sciences Center, Tsinghua University, Beijing.
+
 ## Conference (attended)
 
 1. 5-9 December 2022,
@@ -97,6 +105,7 @@ comment:
 
 [agea_seminar]: https://sites.google.com/ncts.ntu.edu.tw/agea-seminar
 [algebraic_dynamics_seminar]: https://sites.google.com/view/shengmeng/seminars/seminar-on-algebraic-dynamics
+[cb]: https://ymsc.tsinghua.edu.cn/en/info/1031/1892.htm
 [dqz]: https://blog.nus.edu.sg/matzdq/
 [ecnu_2023]: https://math.ecnu.edu.cn/xlv/conference%202023/conf-ag-n-2023.html
 [geometry_moduli]: https://dawei-chen-math.github.io/Geometry-Moduli/
@@ -114,3 +123,5 @@ comment:
 [tg_nus]: https://www.math.nus.edu.sg/category/events/colloquia-seminars/topology-geometry-dynamics/
 [tsimf_2023]: https://tsimf.tsinghua.edu.cn/info/1287/1418.htm
 [wkt]: https://discovery.nus.edu.sg/454-wing-keung-to
+[ymsc_ag_2026]: https://ymsc.tsinghua.edu.cn/info/1060/5133.htm
+[ymsc_modern_ag_2026]: https://ymsc.tsinghua.edu.cn/info/1500/5190.htm
