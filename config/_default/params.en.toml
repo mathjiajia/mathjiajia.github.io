@@ -16,36 +16,9 @@ iconColor = "#5bbad5"
 tileColor = "#da532c"
 # Search config
 [search]
-enable = true
-# type of search engine ("algolia", "fuse")
-type = "algolia"
-# max index length of the chunked content
-contentLength = 4000
-# placeholder of the search bar
 placeholder = ""
-# max number of results length
 maxResultLength = 10
-# snippet length of the result
-snippetLength = 300
-# HTML tag name of the highlight part in results
-highlightTag = "em"
-# whether to use the absolute URL based on the baseURL in search index
-absoluteURL = false
-[search.algolia]
-index = "gh"
-appID = "QIR9G366NL"
-searchKey = "fa2c4e59e4d9da7afecfe99c54b233fc"
-[search.fuse]
-# https://fusejs.io/api/options.html
-isCaseSensitive = false
-minMatchCharLength = 2
-findAllMatches = false
-location = 0
-threshold = 0.1
-distance = 100
-ignoreLocation = true
-useExtendedSearch = false
-ignoreFieldNorm = false
+
 # Home page config
 [home]
 # amount of RSS pages

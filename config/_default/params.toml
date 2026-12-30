@@ -98,8 +98,6 @@ rss = 10
 [page]
 # whether to hide a page from home page
 hiddenFromHomePage = false
-# whether to hide a page from search results
-hiddenFromSearch = false
 # whether to enable twemoji
 twemoji = false
 # whether to enable lightgallery

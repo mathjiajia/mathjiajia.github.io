@@ -8,3 +8,10 @@ enableEmoji = true
 
 theme = "DoIt"
 # themesDir = "../.."
+
+[search]
+enable = true
+fragments = true
+
+[[search.includes]]
+kind = "page"
